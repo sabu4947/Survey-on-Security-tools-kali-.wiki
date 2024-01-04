@@ -87,6 +87,21 @@ command used-hydra
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/9e380b88-335e-4540-a283-d8e9a0520c1d)
 
+**WIRELESS ATTACKS**
+
+*Description- Reaver is a Linux-based tool designed for brute-force attacks against Wi-Fi Protected Setup (WPS) registrar PINs.
+
+command used- reaver -h
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/556f52ab-b107-461e-a3b0-c1afe60bc39d)
+
+*Description- PixieWPS is a tool used to exploit the offline WPS PIN generation vulnerability in certain routers.
+
+command used- pixiewps -h
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/0f166da4-dace-41dc-8f69-617a1d40beb5)
+
+
 
 
 
