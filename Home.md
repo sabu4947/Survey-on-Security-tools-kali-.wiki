@@ -67,6 +67,21 @@ command used- skipfish -h
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/f1d38963-e191-4381-8698-156d42e09192)
 
+**PASSWORD ATTACKS**
+
+*Description- Wordlists are collections of words that are often used for various purposes, such as password cracking, dictionary attacks, and testing the security of systems.
+
+command used- wordlists
+
+![7](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/a5cd318d-c652-421b-9caa-5d0c955f5ef8)
+
+*Description- Ncrack is a high-speed network authentication cracking tool.
+
+command used- ncrack -h
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/700141fe-81c3-4da6-854a-fbad5307dcf0)
+
+
 
 
 
