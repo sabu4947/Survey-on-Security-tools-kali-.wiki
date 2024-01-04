@@ -131,6 +131,22 @@ command used- kismet -h
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/1785c1a4-5f67-41a8-9c00-bcf47b2453e9)
 
+**SNIFFING AND SPOOFING**
+
+*Description- The macchanger tool in Linux is used to manipulate the Media Access Control (MAC) address of a network interface.
+
+![8](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/06659ed6-c1f6-45e9-8fe9-1b676132f400)
+
+*Description-Minicom is a terminal emulator program for Linux and other Unix-like operating systems.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/4817b5ec-8b9f-40df-a7c3-da058b74f566)
+
+*Descrption- mitmproxy is an open-source and versatile tool for performing man-in-the-middle (MitM) attacks on network traffic.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/aab328cf-66d2-448b-8210-638b7690731c)
+
+
+
 
 
 
