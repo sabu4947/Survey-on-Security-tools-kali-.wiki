@@ -169,6 +169,13 @@ command used- kismet -h
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/fb32b37a-bbb7-4d65-97dc-8547ffa0a296)
 
+**REPORTING TOOLS**
+
+*Descrption- Pipal gives us the stats and the information to help us analyse the passwords.
+
+![11](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/4f938283-d665-49c6-b123-8ebeacc29b39)
+
+
 
 
 
