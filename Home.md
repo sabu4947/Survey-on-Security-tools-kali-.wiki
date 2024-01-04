@@ -81,6 +81,13 @@ command used- ncrack -h
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/700141fe-81c3-4da6-854a-fbad5307dcf0)
 
+*Description- Hydra is a popular and versatile password-cracking tool that supports various network protocols and applications.
+
+command used-hydra
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/9e380b88-335e-4540-a283-d8e9a0520c1d)
+
+
 
 
 
