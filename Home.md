@@ -121,6 +121,18 @@ command used- kismet -h
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/27ab5856-a28b-45d3-bd9b-4bfe14681a6a)
 
+**EXPLOITATION TOOLS**
+
+*Description- searchsploit is a command-line search tool that is part of the Exploit Database (Exploit-DB) project.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/57d7af47-0e94-409e-90c5-0d868ae6851e)
+
+*Description- Metasploit Framework is a powerful open-source penetration testing framework that provides tools for developing, testing, and executing exploits against remote targets.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/1785c1a4-5f67-41a8-9c00-bcf47b2453e9)
+
+
+
 
 
 
