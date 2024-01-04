@@ -55,6 +55,13 @@ command used- sqlmap
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/09705e5c-cc4a-4e10-bec8-37104525c073)
 
+* Description- Skipfish is a web application security scanner that is designed to identify vulnerabilities in web applications.
+
+command used- skipfish -h
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/1ceb704d-632e-46fa-ad2f-2e739056c0e8)
+
+
 
 
 
