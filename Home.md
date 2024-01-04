@@ -49,6 +49,13 @@ command used- wpscan
 
 ![6](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/4566a392-98cf-4c7e-ac71-94e695a8e07b)
 
+* Description- SQLMap is an open-source penetration testing tool that automates the process of detecting and exploiting SQL injection vulnerabilities in database-driven web applications.
+
+command used- sqlmap
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/09705e5c-cc4a-4e10-bec8-37104525c073)
+
+
 
 
 
