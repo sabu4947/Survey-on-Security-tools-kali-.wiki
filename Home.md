@@ -145,6 +145,17 @@ command used- kismet -h
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/aab328cf-66d2-448b-8210-638b7690731c)
 
+**POST EXPLOITATION**
+
+*Descrption- Weevely is a well-known penetration testing tool used for creating and managing PHP web shells.
+
+![9](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/1c329a4d-e6c0-4f1e-9603-0f4c1c525beb)
+
+*Descrption- PowerSploit is a collection of PowerShell scripts that are designed to aid penetration testers, red teamers, and security professionals in various post-exploitation tasks on Windows systems.
+
+![10](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/47f71e42-e6d1-4554-ac08-33ae50a71b5e)
+
+
 
 
 
