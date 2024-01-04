@@ -155,6 +155,21 @@ command used- kismet -h
 
 ![10](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/47f71e42-e6d1-4554-ac08-33ae50a71b5e)
 
+**FORENSICS**
+
+*Descrption- Binwalk is a tool designed for analyzing, reverse engineering, and extracting firmware images.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/d8ca488b-01ad-4298-9436-de52455eb2c3)
+
+*Descrption- Bulk Extractor is a powerful and open-source digital forensics tool designed for analyzing large volumes of data to extract useful information.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/e5b36166-1c28-443f-b36f-78acbbf56310)
+
+*Descrption- hashdeep is a command-line hashing tool used to compute and compare hash values for files and directories.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/fb32b37a-bbb7-4d65-97dc-8547ffa0a296)
+
+
 
 
 
