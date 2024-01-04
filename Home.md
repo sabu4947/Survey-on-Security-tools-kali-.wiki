@@ -19,6 +19,21 @@ Command used- netcat -h
 
 ![3](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/c0077662-c9f2-4ec9-8a7d-cb50833df53b)
 
+ **VULNERABILITY ANALYSIS**
+
+* Description-Nikto is an open-source web server scanner that performs comprehensive tests against web servers for multiple items, including over 6700 potentially dangerous files or programs.
+
+Command used- nikto -h
+
+![4](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/3facb9ab-602e-442d-8a80-dadd8565faae)
+
+* Description- Fuzzing is a testing technique that involves providing invalid, unexpected, or random data as inputs to a software application to discover vulnerabilities.
+
+command used- generic_chunked
+
+![5](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/fd5ba175-ba90-45cd-b677-abf441bc46dd)
+
+
 
 
 
