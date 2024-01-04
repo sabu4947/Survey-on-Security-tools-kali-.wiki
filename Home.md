@@ -101,6 +101,29 @@ command used- pixiewps -h
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/0f166da4-dace-41dc-8f69-617a1d40beb5)
 
+* Description- Kismet is a wireless network detector, sniffer, and intrusion detection system that runs on Linux.
+
+command used- kismet -h
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/5c816e91-b389-44f9-ae69-8149ca9a0e98)
+
+**REVERSE ENGINEERING**
+
+*Description- Clang is not a tool itself but rather a compiler front end for the C, C++, and Objective-C programming languages.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/c7b8846e-1a2a-44f1-860d-3bc69405c2d5)
+
+*Description-clang++ is the C++ frontend for the Clang compiler.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/fb6aa883-444e-4ad7-a9a2-20453e09cb2f)
+
+*Description- Radare2 is a powerful, open-source framework for reverse engineering and binary analysis.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/27ab5856-a28b-45d3-bd9b-4bfe14681a6a)
+
+
+
+
 
 
 
