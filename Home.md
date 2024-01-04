@@ -33,6 +33,25 @@ command used- generic_chunked
 
 ![5](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/fd5ba175-ba90-45cd-b677-abf441bc46dd)
 
+* Description- VOIP TOOLS - VOIPHOPPER
+VoIP Hopper is a GPLv3 licensed security tool, written in C that rapidly runs a VLAN Hop security test.
+
+command used- voiphopper
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/10f00a1a-c413-4789-8c63-f906a78bf6bd)
+
+
+ **WEB APPLICATION ANALYSIS**
+
+* Description- WPScan is a popular open-source WordPress vulnerability scanner.
+
+command used- wpscan
+
+![6](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/4566a392-98cf-4c7e-ac71-94e695a8e07b)
+
+
+
+
 
 
 
