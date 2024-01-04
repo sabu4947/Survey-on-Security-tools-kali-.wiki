@@ -61,6 +61,13 @@ command used- skipfish -h
 
 ![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/1ceb704d-632e-46fa-ad2f-2e739056c0e8)
 
+**DATABASE ASSESSMENT**
+
+*Description- SQLite Database Browser is a graphical tool to create, design, and edit SQLite database files.
+
+![image](https://github.com/sabu4947/Survey-on-Security-tools-kali-/assets/54542719/f1d38963-e191-4381-8698-156d42e09192)
+
+
 
 
 
